@@ -29,12 +29,13 @@ var server = http.createServer(function(request, response){
   response.write(‘hi’);
   response.end();
 });
-server.listen(3000);
+server.listen(3000);  
 
+Open browser and go to http://localhost:3000 to see server output
 
+##Running the server
 
-Running the server
-node file.js
-or install “npm install nodemon” and run “nodemon” inside the project folder which will automatically restart the server when file changes are detected
-Open browser and go to http://localhost:3000 to see server.
+`node file.js` //will need to manually restart server when changes are made
+
+or install "nodemon", `npm install nodemon` and run “nodemon” inside the project folder which will automatically restart the server when file changes are detected
 
