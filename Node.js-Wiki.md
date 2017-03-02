@@ -19,9 +19,9 @@ Use Node Package Manager (NPM) to install modules. Use the --save option to appe
 
 `npm init` or `npm init -f`
 
-Will ask a serious of questions about the project. It creates the package.json file. This file lists stuff about the application including dependencies. Using the "-f" 
+Will ask a serious of questions about the project. It creates the package.json file. This file lists stuff about the application including dependencies. Using the "-f" flag will accept all defaults.
 
-Creating an HTTP Web Server
+##Creating an HTTP Web Server for testing
 
 var http = require(‘http’);
 var server = http.createServer(function(request, response){
